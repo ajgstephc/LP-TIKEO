@@ -17,8 +17,8 @@ export default function Desktop() {
 </nav>
 </div>
 <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-<a className="ghost" href="#" style={{ fontSize: '14px', fontWeight: '500', padding: '8px 14px', borderRadius: '6px' }}>Se connecter</a>
-<a className="btn" href="#tarifs" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '14px', fontWeight: '500', padding: '8px 16px', borderRadius: '6px' }}>Créer ma page</a>
+<a className="ghost" href="https://www.tikeo.pro/login" style={{ fontSize: '14px', fontWeight: '500', padding: '8px 14px', borderRadius: '6px' }}>Se connecter</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '14px', fontWeight: '500', padding: '8px 16px', borderRadius: '6px' }}>Créer ma page</a>
 </div>
 </div>
 </header>
@@ -30,7 +30,7 @@ export default function Desktop() {
 <h1 style={{ fontSize: '64px', lineHeight: '1.05', letterSpacing: '-2px', maxWidth: '860px', fontWeight: '700' }}>Vos clients réservent et paient. Vous, vous travaillez.</h1>
 <p style={{ fontSize: '18px', maxWidth: '620px' }}>Une page de réservation à votre nom, un agenda toujours à jour et l'acompte payé par Mobile Money. Fini les rendez-vous gérés sur WhatsApp.</p>
 <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', marginTop: '6px' }}>
-<a className="btn" href="#tarifs" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>Créer ma page gratuitement<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>Créer ma page gratuitement<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
 <a className="ghost" href="#etapes" style={{ background: '#fff', border: '1px solid #E4E4E7', color: '#09090B', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px' }}>Voir comment ça marche</a>
 </div>
 <p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '12px', color: '#71717A' }}>Gratuit pour démarrer · Sans abonnement · Prêt en quelques minutes</p>
@@ -234,7 +234,7 @@ export default function Desktop() {
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Widget pour votre site</span>
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Sans abonnement, sans engagement</span>
 </div>
-<a className="btn" href="#" style={{ marginTop: 'auto', background: '#09090B', color: '#FAFAFA', fontSize: '14px', fontWeight: '500', padding: '11px', borderRadius: '8px', textAlign: 'center' }}>Créer ma page gratuitement</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ marginTop: 'auto', background: '#09090B', color: '#FAFAFA', fontSize: '14px', fontWeight: '500', padding: '11px', borderRadius: '8px', textAlign: 'center' }}>Créer ma page gratuitement</a>
 </div>
 </div>
 </div>
@@ -246,7 +246,7 @@ export default function Desktop() {
 <h2 style={{ fontSize: '40px', lineHeight: '1.1', letterSpacing: '-1.2px', color: '#FAFAFA', maxWidth: '640px' }}>Votre prochain client peut réserver ce soir</h2>
 <p style={{ fontSize: '16px', color: '#A1A1AA', maxWidth: '480px' }}>Créez votre page gratuitement et partagez votre lien dès aujourd'hui.</p>
 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', justifyContent: 'center', marginTop: '8px' }}>
-<a className="btn" href="#" style={{ background: '#FAFAFA', color: '#09090B', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px' }}>Créer ma page gratuitement</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#FAFAFA', color: '#09090B', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px' }}>Créer ma page gratuitement</a>
 <a href="#" style={{ border: '1px solid #3F3F46', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', padding: '11px 22px', borderRadius: '8px' }}>Demander une démo</a>
 </div>
 </div>

@@ -12,7 +12,7 @@ export default function Mobile() {
 <header style={{ position: 'sticky', top: '0', zIndex: '10', background: 'rgba(255,255,255,0.9)', backdropFilter: 'blur(8px)', borderBottom: '1px solid #E4E4E7', padding: '10px 16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px' }}>
 <a href="#m-top" aria-label="Tikeo, accueil"><img src="logo.svg" alt="Tikeo" style={{ height: '24px', width: 'auto', display: 'block' }} /></a>
 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-<a className="btn" href="#m-tarifs" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '13px', fontWeight: '500', padding: '0 14px', height: '40px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px' }}>Créer ma page</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '13px', fontWeight: '500', padding: '0 14px', height: '40px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px' }}>Créer ma page</a>
 <button type="button" id="menu-btn" aria-expanded={open} onClick={() => setOpen((o) => !o)} aria-controls="menu-panel" aria-label="Ouvrir le menu" style={{ width: '44px', height: '40px', border: '1px solid #E4E4E7', borderRadius: '8px', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2" strokeLinecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
 </div>
 </header>
@@ -22,7 +22,7 @@ export default function Mobile() {
 <a href="#m-fonctionnalites" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Fonctionnalités</a>
 <a href="#m-secteurs" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Secteurs</a>
 <a href="#m-tarifs" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Tarifs</a>
-<a href="#" style={{ padding: '12px 4px' }}>Se connecter</a>
+<a href="https://www.tikeo.pro/login" style={{ padding: '12px 4px' }}>Se connecter</a>
 </nav>
 
 {/* Hero */}
@@ -31,7 +31,7 @@ export default function Mobile() {
 <h1 style={{ fontSize: '38px', lineHeight: '1.08', letterSpacing: '-1.2px', fontWeight: '700' }}>Vos clients réservent et paient. Vous, vous travaillez.</h1>
 <p style={{ fontSize: '16px' }}>Une page de réservation à votre nom, un agenda toujours à jour et l'acompte payé par Mobile Money.</p>
 <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '4px' }}>
-<a className="btn" href="#m-tarifs" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>Créer ma page gratuitement<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>Créer ma page gratuitement<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
 <a href="#m-etapes" style={{ background: '#fff', border: '1px solid #E4E4E7', color: '#09090B', fontSize: '15px', fontWeight: '500', height: '48px', boxSizing: 'border-box', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>Voir comment ça marche</a>
 </div>
 <p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', color: '#71717A' }}>Gratuit · Sans abonnement · Prêt en quelques minutes</p>
@@ -178,7 +178,7 @@ export default function Mobile() {
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Widget pour votre site</span>
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Sans abonnement, sans engagement</span>
 </div>
-<a className="btn" href="#" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>Créer ma page gratuitement</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ background: '#09090B', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>Créer ma page gratuitement</a>
 </div>
 </section>
 
@@ -187,7 +187,7 @@ export default function Mobile() {
 <div style={{ background: '#09090B', borderRadius: '16px', padding: '40px 22px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '14px' }}>
 <h2 style={{ fontSize: '28px', lineHeight: '1.12', letterSpacing: '-0.8px', color: '#FAFAFA' }}>Votre prochain client peut réserver ce soir</h2>
 <p style={{ fontSize: '15px', color: '#A1A1AA' }}>Créez votre page gratuitement et partagez votre lien dès aujourd'hui.</p>
-<a className="btn" href="#m-tarifs" style={{ width: '100%', background: '#FAFAFA', color: '#09090B', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginTop: '4px' }}>Créer ma page gratuitement</a>
+<a className="btn" href="https://www.tikeo.pro/login" style={{ width: '100%', background: '#FAFAFA', color: '#09090B', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginTop: '4px' }}>Créer ma page gratuitement</a>
 <a href="#" style={{ width: '100%', boxSizing: 'border-box', border: '1px solid #3F3F46', color: '#FAFAFA', fontSize: '15px', fontWeight: '500', height: '48px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>Demander une démo</a>
 </div>
 </section>
