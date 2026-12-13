@@ -76,11 +76,11 @@ export default function Mobile() {
 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '10px' }}><p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '1px', color: '#E61C5A' }}>En 03 étapes</p><h2 style={{ fontSize: '30px', lineHeight: '1.12', letterSpacing: '-0.9px' }}>Comment ça marche</h2></div>
 <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
 {/* Étape 1 */}
-<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '540px', boxSizing: 'border-box', padding: '32px 20px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '10px', overflow: 'hidden' }}>
+<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '390px', boxSizing: 'border-box', padding: '24px 18px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '6px', overflow: 'hidden' }}>
 <span style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '12px', color: '#71717A', border: '1px solid #E4E4E7', borderRadius: '999px', padding: '1px 10px', background: '#fff' }}>01</span>
-<h3 style={{ fontSize: '22px', letterSpacing: '-0.6px' }}>Créez votre page</h3>
-<p style={{ fontSize: '15px', maxWidth: '280px' }}>Nom, téléphone et vos prestations. Votre page est prête en quelques minutes.</p>
-<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '250px', height: '340px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
+<h3 style={{ fontSize: '20px', letterSpacing: '-0.5px' }}>Créez votre page</h3>
+<p style={{ fontSize: '14px', lineHeight: '1.45', maxWidth: '280px' }}>Nom, téléphone et vos prestations. Votre page est prête en quelques minutes.</p>
+<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '230px', height: '235px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
 <div style={{ height: '100%', background: '#fff', borderRadius: '32px 32px 0 0', padding: '12px 16px 0', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '9px', textAlign: 'left', overflow: 'hidden' }}>
 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '10px', fontWeight: '600', color: '#09090B' }}><span>10:16</span><span style={{ width: '72px', height: '20px', borderRadius: '999px', background: '#09090B' }}></span><span style={{ display: 'flex', gap: '3px' }}><span style={{ width: '12px', height: '7px', borderRadius: '2px', background: '#09090B' }}></span><span style={{ width: '16px', height: '7px', borderRadius: '2px', background: '#09090B' }}></span></span></div>
 <img src="logo.svg" alt="" style={{ height: '20px', width: 'auto', alignSelf: 'center', marginTop: '6px' }} />
@@ -94,11 +94,11 @@ export default function Mobile() {
 </div>
 
 {/* Étape 2 */}
-<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '540px', boxSizing: 'border-box', padding: '32px 20px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '10px', overflow: 'hidden', animationDelay: '.12s' }}>
+<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '390px', boxSizing: 'border-box', padding: '24px 18px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '6px', overflow: 'hidden', animationDelay: '.12s' }}>
 <span style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '12px', color: '#71717A', border: '1px solid #E4E4E7', borderRadius: '999px', padding: '1px 10px', background: '#fff' }}>02</span>
-<h3 style={{ fontSize: '22px', letterSpacing: '-0.6px' }}>Partagez votre lien</h3>
-<p style={{ fontSize: '15px', maxWidth: '280px' }}>Dans votre statut WhatsApp, votre bio Instagram ou sur votre site.</p>
-<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '250px', height: '340px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
+<h3 style={{ fontSize: '20px', letterSpacing: '-0.5px' }}>Partagez votre lien</h3>
+<p style={{ fontSize: '14px', lineHeight: '1.45', maxWidth: '280px' }}>Dans votre statut WhatsApp, votre bio Instagram ou sur votre site.</p>
+<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '230px', height: '235px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
 <div style={{ height: '100%', background: '#fff', borderRadius: '32px 32px 0 0', padding: '12px 16px 0', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', textAlign: 'left', overflow: 'hidden' }}>
 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '10px', fontWeight: '600', color: '#09090B' }}><span>10:16</span><span style={{ width: '72px', height: '20px', borderRadius: '999px', background: '#09090B' }}></span><span style={{ display: 'flex', gap: '3px' }}><span style={{ width: '12px', height: '7px', borderRadius: '2px', background: '#09090B' }}></span><span style={{ width: '16px', height: '7px', borderRadius: '2px', background: '#09090B' }}></span></span></div>
 <img src="logo.svg" alt="" style={{ height: '20px', width: 'auto', alignSelf: 'flex-start', marginTop: '6px' }} />
@@ -122,11 +122,11 @@ export default function Mobile() {
 </div>
 
 {/* Étape 3 */}
-<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '540px', boxSizing: 'border-box', padding: '32px 20px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '10px', overflow: 'hidden', animationDelay: '.24s' }}>
+<div className="step" style={{ border: '1px solid #E4E4E7', borderRadius: '16px', background: 'linear-gradient(#FAFAFA, #fff)', height: '390px', boxSizing: 'border-box', padding: '24px 18px 0', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '6px', overflow: 'hidden', animationDelay: '.24s' }}>
 <span style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '12px', color: '#71717A', border: '1px solid #E4E4E7', borderRadius: '999px', padding: '1px 10px', background: '#fff' }}>03</span>
-<h3 style={{ fontSize: '22px', letterSpacing: '-0.6px' }}>Recevez et encaissez</h3>
-<p style={{ fontSize: '15px', maxWidth: '280px' }}>Le client réserve et paie l'acompte. Vous êtes notifié, même quand vous travaillez.</p>
-<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '250px', height: '340px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
+<h3 style={{ fontSize: '20px', letterSpacing: '-0.5px' }}>Recevez et encaissez</h3>
+<p style={{ fontSize: '14px', lineHeight: '1.45', maxWidth: '280px' }}>Le client réserve et paie l'acompte. Vous êtes notifié, même quand vous travaillez.</p>
+<div className="phone" aria-hidden="true" style={{ marginTop: 'auto', width: '230px', height: '235px', boxSizing: 'border-box', background: '#09090B', borderRadius: '40px 40px 0 0', padding: '9px 9px 0' }}>
 <div style={{ height: '100%', background: '#18181B', borderRadius: '32px 32px 0 0', padding: '12px 10px 0', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '7px', textAlign: 'left', overflow: 'hidden' }}>
 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '10px', fontWeight: '600', color: '#fff', padding: '0 6px' }}><span>21:49</span><span style={{ width: '72px', height: '20px', borderRadius: '999px', background: '#000' }}></span><span style={{ display: 'flex', gap: '3px' }}><span style={{ width: '12px', height: '7px', borderRadius: '2px', background: '#fff' }}></span><span style={{ width: '16px', height: '7px', borderRadius: '2px', background: '#fff' }}></span></span></div>
 <div className="notif" style={{ marginTop: '8px', background: 'rgba(255,255,255,0.12)', borderRadius: '14px', padding: '8px 10px', display: 'flex', gap: '8px', alignItems: 'flex-start' }}><span style={{ flex: 'none', width: '24px', height: '24px', borderRadius: '6px', background: '#E61C5A' }}></span><span style={{ fontSize: '10px', lineHeight: '1.35', color: '#E4E4E7' }}><b style={{ color: '#fff' }}>Nouvelle réservation</b> · maintenant<br />Aïcha K. · Tresses + soin · Sam. 10:30</span></div>
