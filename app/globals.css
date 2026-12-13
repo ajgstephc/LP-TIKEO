@@ -39,3 +39,14 @@ details[open] .chev{transform:rotate(180deg)}
 .feat:hover::before,.feat:active::before{transform:scaleX(1)}
 .feat:hover svg,.feat:active svg{stroke:#E61C5A;transform:translateY(-2px)}
 @media (prefers-reduced-motion: reduce){.feat,.feat::before,.feat svg{transition:none}}
+
+/* Titre en machine à écrire */
+.tw-caret{display:inline-block;position:relative;width:0;height:0}
+.tw-caret::after{content:"";position:absolute;left:.06em;bottom:-.1em;width:.07em;min-width:2px;height:.92em;background:#E61C5A;animation:tw-blink 1s step-end infinite}
+@keyframes tw-blink{50%{opacity:0}}
+
+/* Cartes des secteurs : bordure au survol */
+.sector{transition:border-color .2s ease, box-shadow .2s ease, transform .2s ease}
+.sector:hover,.sector:active{border-color:#E61C5A!important;box-shadow:0 0 0 3px rgba(230,28,90,.12);transform:translateY(-2px)}
+.sector-dark:hover,.sector-dark:active{box-shadow:0 0 0 3px rgba(230,28,90,.25)}
+@media (prefers-reduced-motion: reduce){.sector{transition:none}.sector:hover{transform:none}.tw-caret::after{animation:none}}
