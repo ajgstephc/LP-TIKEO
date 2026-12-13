@@ -228,7 +228,7 @@ export default function Desktop() {
 <div style={{ width: '100%', maxWidth: '440px', display: 'flex', flexDirection: 'column' }}>
 <div style={{ border: '1px solid #E4E4E7', borderRadius: '12px', padding: '28px', display: 'flex', flexDirection: 'column', gap: '18px' }}>
 <div><h3 style={{ fontSize: '18px' }}>Tout inclus</h3><p style={{ fontSize: '14px' }}>Un seul tarif, pour tous les prestataires.</p></div>
-<p style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}><span style={{ fontSize: '44px', fontWeight: '700', color: '#09090B', letterSpacing: '-1.5px', lineHeight: '1' }}>[X] %</span><span style={{ fontSize: '14px' }}>par paiement encaissé</span></p>
+<p style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}><span style={{ fontSize: '44px', fontWeight: '700', color: '#09090B', letterSpacing: '-1.5px', lineHeight: '1' }}>7 %</span><span style={{ fontSize: '14px' }}>par paiement encaissé</span></p>
 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '14px', color: '#09090B' }}>
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Page de réservation et agenda</span>
 <span style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#09090B" strokeWidth="2.4"><path d="M5 12l5 5 9-10" /></svg>Réservations illimitées</span>
