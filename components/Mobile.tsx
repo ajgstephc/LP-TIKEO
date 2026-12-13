@@ -22,7 +22,6 @@ export default function Mobile() {
 <a href="#m-fonctionnalites" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Fonctionnalités</a>
 <a href="#m-secteurs" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Secteurs</a>
 <a href="#m-tarifs" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>Tarifs</a>
-<a href="#m-faq" style={{ padding: '12px 4px', borderBottom: '1px solid #F4F4F5' }}>FAQ</a>
 <a href="#" style={{ padding: '12px 4px' }}>Se connecter</a>
 </nav>
 
@@ -183,17 +182,6 @@ export default function Mobile() {
 </div>
 </section>
 
-{/* FAQ */}
-<section id="m-faq" style={{ borderTop: '1px solid #E4E4E7', padding: '56px 20px', display: 'flex', flexDirection: 'column', gap: '20px' }}>
-<h2 style={{ fontSize: '30px', lineHeight: '1.12', letterSpacing: '-0.9px' }}>Questions fréquentes</h2>
-<div style={{ borderTop: '1px solid #E4E4E7' }}>
-<details style={{ borderBottom: '1px solid #E4E4E7', padding: '16px 0' }}><summary style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', fontWeight: '500', fontSize: '15px', color: '#09090B' }}>Faut-il payer un abonnement ?<svg className="chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#71717A" strokeWidth="2" strokeLinecap="round"><path d="M6 9l6 6 6-6" /></svg></summary><p style={{ marginTop: '8px', fontSize: '14px' }}>Non. Créer votre page et recevoir des réservations est gratuit. Une commission s'applique seulement sur les paiements encaissés en ligne.</p></details>
-<details style={{ borderBottom: '1px solid #E4E4E7', padding: '16px 0' }}><summary style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', fontWeight: '500', fontSize: '15px', color: '#09090B' }}>Comment mes clients paient-ils ?<svg className="chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#71717A" strokeWidth="2" strokeLinecap="round"><path d="M6 9l6 6 6-6" /></svg></summary><p style={{ marginTop: '8px', fontSize: '14px' }}>Par Mobile Money, depuis leur téléphone, au moment de réserver. Vous choisissez un acompte ou la totalité.</p></details>
-<details style={{ borderBottom: '1px solid #E4E4E7', padding: '16px 0' }}><summary style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', fontWeight: '500', fontSize: '15px', color: '#09090B' }}>Quand est-ce que je reçois mon argent ?<svg className="chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#71717A" strokeWidth="2" strokeLinecap="round"><path d="M6 9l6 6 6-6" /></svg></summary><p style={{ marginTop: '8px', fontSize: '14px' }}>Les paiements s'ajoutent à votre solde Tikeo. Vous demandez un retrait vers votre compte Mobile Money quand vous le souhaitez.</p></details>
-<details style={{ borderBottom: '1px solid #E4E4E7', padding: '16px 0' }}><summary style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px', fontWeight: '500', fontSize: '15px', color: '#09090B' }}>J'ai déjà un site, puis-je l'utiliser ?<svg className="chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#71717A" strokeWidth="2" strokeLinecap="round"><path d="M6 9l6 6 6-6" /></svg></summary><p style={{ marginTop: '8px', fontSize: '14px' }}>Oui. Le widget Tikeo s'ajoute à votre site avec un copier-coller, et vos clients réservent sans le quitter.</p></details>
-</div>
-</section>
-
 {/* CTA */}
 <section style={{ padding: '0 20px 56px' }}>
 <div style={{ background: '#09090B', borderRadius: '16px', padding: '40px 22px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '14px' }}>
@@ -208,7 +196,7 @@ export default function Mobile() {
 <footer style={{ borderTop: '1px solid #E4E4E7', padding: '32px 20px', display: 'flex', flexDirection: 'column', gap: '24px', fontSize: '14px' }}>
 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}><img src="logo.svg" alt="Tikeo" style={{ height: '24px', width: 'auto', alignSelf: 'flex-start' }} /><p>Réservation et paiement en ligne pour les métiers sur rendez-vous.</p></div>
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '20px' }}>
-<div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}><p style={{ color: '#09090B', fontWeight: '500' }}>Produit</p><a href="#m-fonctionnalites" style={{ color: '#52525B' }}>Fonctionnalités</a><a href="#m-tarifs" style={{ color: '#52525B' }}>Tarifs</a><a href="#m-faq" style={{ color: '#52525B' }}>FAQ</a></div>
+<div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}><p style={{ color: '#09090B', fontWeight: '500' }}>Produit</p><a href="#m-fonctionnalites" style={{ color: '#52525B' }}>Fonctionnalités</a><a href="#m-tarifs" style={{ color: '#52525B' }}>Tarifs</a></div>
 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}><p style={{ color: '#09090B', fontWeight: '500' }}>Contact &amp; légal</p><a href="#" style={{ color: '#52525B' }}>[E-MAIL SUPPORT]</a><a href="#" style={{ color: '#52525B' }}>Mentions légales</a><a href="#" style={{ color: '#52525B' }}>Confidentialité</a></div>
 </div>
 <p style={{ fontSize: '12px', color: '#71717A' }}>© 2026 Tikeo</p>
